@@ -1,0 +1,33 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int puntos = 0;
+        String respuesta;
+
+        System.out.println("======================================");
+        System.out.println("      TEST DE PERSONALIDAD SIMPLE     ");
+        System.out.println("======================================");
+        System.out.println("Responde las siguientes preguntas con la letra (a, b o c).");
+        System.out.println();
+
+        // Pregunta 1
+        System.out.println("1. ¿Qué prefieres hacer un fin de semana?");
+        System.out.println("a) Salir con amigos");
+        System.out.println("b) Quedarme en casa viendo series");
+        System.out.println("c) Hacer deporte o actividades al aire libre");
+        System.out.print("Tu respuesta: ");
+        respuesta = sc.nextLine();
+
+        if (respuesta.equalsIgnoreCase("a")) {
+            puntos += 2;
+        } else if (respuesta.equalsIgnoreCase("b")) {
+            puntos += 1;
+        } else if (respuesta.equalsIgnoreCase("c")) {
+            puntos += 3;
+        } else {
+            System.out.println("Respuesta no válida. Se te asignarán 0 puntos.");
+        }
+
+        System.out.println();
